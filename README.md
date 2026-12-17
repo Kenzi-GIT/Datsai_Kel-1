@@ -49,4 +49,4 @@ Notebooks are written in Indonesian.
 
 Kenji Ratanaputra — outlier handling and notebook integration/formatting. Datsai Kel-1 team project.
 
-[Portfolio](https://kenjiratanaputra.vercel.app) · [GitHub](https://github.com/Kenzi-GIT)
+[GitHub](https://github.com/Kenzi-GIT)
